@@ -16,6 +16,7 @@ sudo mongod
 Set up Golang
 ----
 ``` 
+download and install golang from https://golang.org/dl/
 export GOPATH=$(pwd)/rest_golang  (absolute path)
 cd rest_golang/src/rest/server
 go get (compile project)
