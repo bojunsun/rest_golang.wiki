@@ -35,6 +35,7 @@ Open MongoDB
 ----
 ``` 
 mongo
+show dbs
 use rest
 show collections
 ```
